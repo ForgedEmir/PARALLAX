@@ -1,8 +1,12 @@
-<div align="center">
-
-![PARALLAX](assets/hero.png)
+![PARALLAX](.github/assets/banner.png)
 
 # PARALLAX
+
+Uses visual evidence and deterministic rules to check physical workflows before an automation proceeds.
+
+![Language TypeScript](https://img.shields.io/badge/Language-TypeScript-334155?style=flat-square) [![License MIT](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](LICENSE) ![Status Hackathon prototype](https://img.shields.io/badge/Status-Hackathon%20prototype-1e40af?style=flat-square)
+
+<div align="center">
 
 ### The autonomous reality reconciliation layer
 
